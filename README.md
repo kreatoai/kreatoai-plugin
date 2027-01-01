@@ -20,7 +20,7 @@ Plan, schedule and publish your social media posts by asking Claude. [Kreatoai](
 | `reply-to-comments-and-dms` | Finds who is waiting, drafts the replies, sends the ones you approve |
 | `social-media-report` | Writes a clear report with a comparison to the previous period |
 
-It also connects Claude to the Kreatoai server at `https://api.kreatoai.com/mcp/social`. The plugin contains only text files: no script, no hook, no package to install.
+It also connects Claude to the Kreatoai server at `https://api.kreatoai.com/mcp/social`. The plugin contains only text files: no script, no hook, no package to install. When you ask Claude to post a file from your computer, Claude sends that one file to Kreatoai's storage with a `curl` command written in the `social-media-scheduler` skill. Nothing the server returns is ever run.
 
 ## Get started
 
