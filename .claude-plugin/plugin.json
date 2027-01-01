@@ -9,7 +9,11 @@
     "url": "https://kreatoai.com"
   },
   "homepage": "https://kreatoai.com/en/claude",
+  "repository": "https://github.com/kreatoai/kreatoai-plugin",
+  "documentationUrl": "https://kreatoai.com/developers/mcp",
+  "supportUrl": "https://kreatoai.com/en/contact",
   "privacyPolicyUrl": "https://kreatoai.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://kreatoai.com/en/terms-of-service",
   "license": "MIT",
   "keywords": [
     "social-media-scheduler",
