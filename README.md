@@ -22,6 +22,28 @@ Plan, schedule and publish your social media posts by asking Claude. [Kreatoai](
 
 It also connects Claude to the Kreatoai server at `https://api.kreatoai.com/mcp/social`. The plugin contains only text files: no script, no hook, no package to install. When you ask Claude to post a file from your computer, Claude sends that one file to Kreatoai's storage with a `curl` command written in the `social-media-scheduler` skill. Nothing the server returns is ever run.
 
+## What Claude can do in your name
+
+The Kreatoai server gives Claude tools that act on your connected accounts. These are all the ones that publish, send, change or delete something:
+
+| Action | Tool | What happens | Can it be undone? |
+|---|---|---|---|
+| **Publish** | `create_post` | Publishes a post on the accounts you choose, now or at the time you set | A scheduled post can be cancelled. Once published, it can only be removed on the network itself |
+| **Change** | `update_post` | Changes the text, files, options or time of a scheduled post | The previous version is not kept |
+| **Cancel** | `cancel_post` | Cancels a scheduled post, which will not go out | No, the post has to be created again |
+| **Send** | `reply_to_comment` | Publishes a public reply to a Facebook or Instagram comment, as your account | Not from Kreatoai |
+| **Send** | `send_message` | Sends a private reply on Instagram or Messenger, as your account | No |
+| **Hide** | `hide_comment` | Hides a comment on your Facebook or Instagram post, or shows it again | Yes |
+| **Send automatically** | `create_comment_automation` | Sends your private message to each person who comments your keyword on Instagram, with a public reply if you want one. It is live as soon as it is created | It can be paused or deleted. Messages already sent stay sent |
+| **Change** | `update_comment_automation` | Changes, pauses or resumes one of these automations | Yes, by changing it again |
+| **Delete** | `delete_comment_automation` | Permanently deletes one of these automations and its message count | No |
+| **Give access** | `request_connect_link` | Creates a link, valid for 30 minutes, to connect one more social account to your Kreatoai workspace. You open it and approve the access yourself, on the network's own page | Yes, disconnect the account in Kreatoai |
+| **Upload** | `upload_media`, `create_upload_url` | Stores the image, video or PDF you chose in Kreatoai, to use it in a post | Not from Claude |
+
+The other tools only read: your workspace, accounts, posts, statistics, comments, messages and automations.
+
+No tool can pay or buy anything, change your plan, delete a published post, disconnect an account, or manage your team.
+
 ## Get started
 
 1. Add the plugin, then connect Kreatoai from the plugin's page. In Claude Code:
