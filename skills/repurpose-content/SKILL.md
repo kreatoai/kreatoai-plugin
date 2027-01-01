@@ -27,7 +27,7 @@ Write a real version for each network, not the same text cut shorter:
 - **Facebook:** conversational, ends with a question people can answer from experience.
 - **Instagram and TikTok:** short text that completes the image or the video. A link in the text is not clickable: say where to find it.
 - **Threads and Bluesky:** the idea alone, in two or three sentences.
-- **Pinterest:** a title people would search for, and the source in `options.pinterest.link`.
+- **Pinterest:** a title people would search for, and the source as `link` in `options.pinterest`.
 - **YouTube:** the first line is the title. A video is required.
 - **Google Business:** what is useful to a local customer, with a button to the page.
 
