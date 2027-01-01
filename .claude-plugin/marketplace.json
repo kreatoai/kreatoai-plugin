@@ -1,0 +1,16 @@
+{
+  "name": "kreatoai",
+  "owner": {
+    "name": "Kreatoai",
+    "email": "contact@kreatoai.com"
+  },
+  "description": "Kreatoai, the social media scheduler for Claude.",
+  "plugins": [
+    {
+      "name": "kreatoai",
+      "source": "./",
+      "description": "Plan, schedule and publish social media posts, answer comments and DMs, and report on results with Kreatoai.",
+      "category": "productivity"
+    }
+  ]
+}

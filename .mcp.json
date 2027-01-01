@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kreatoai": {
+      "type": "http",
+      "url": "https://api.kreatoai.com/mcp/social"
+    }
+  }
+}
